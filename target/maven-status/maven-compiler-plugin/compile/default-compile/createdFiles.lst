@@ -1,0 +1,5 @@
+rob\dominio\Entrenador.class
+rob\presentacion\EntrenadorConsola.class
+rob\infraestructura\EntrenadorRepositorioJSON.class
+rob\infraestructura\EntrenadorRepositorioTXT.class
+rob\presentacion\EntrenadorVentana.class
