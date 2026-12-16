@@ -1,0 +1,10 @@
+0801234567;Carlos Mendoza;carlos@gmail.com
+0802345678;Maria Torres;maria@gmail.com
+0803456789;Jose Ramirez;jose@gmail.com
+0804567890;Ana Lopez;ana@gmail.com
+0805678901;Pedro Zambrano;pedro@gmail.com
+0806789012;Daniela Vera;daniela@gmail.com
+0807890123;Luis Castro;luis@gmail.com
+0808901234;Gabriela Ruiz;gabriela@gmail.com
+0809012345;Miguel Ortiz;miguel@gmail.com
+0800123456;Andrea Moreira;andrea@gmail.com

@@ -1,0 +1,93 @@
+
+[
+  {
+    "idEntrenador": 1,
+    "nombre": "Carlos",
+    "especialidad": "Musculacion",
+    "telefono": "0991234567",
+    "correo": "carlos@gmail.com",
+    "precio": 25.50,
+    "fechaDisponible": "2026-12-20"
+  },
+  {
+    "idEntrenador": 2,
+    "nombre": "Maria",
+    "especialidad": "Yoga",
+    "telefono": "0987654321",
+    "correo": "maria@gmail.com",
+    "precio": 20.00,
+    "fechaDisponible": "2026-12-22"
+  },
+  {
+    "idEntrenador": 3,
+    "nombre": "Pedro",
+    "especialidad": "Crossfit",
+    "telefono": "0971234567",
+    "correo": "pedro@gmail.com",
+    "precio": 30.00,
+    "fechaDisponible": "2026-12-25"
+  },
+  {
+    "idEntrenador": 4,
+    "nombre": "Andrea",
+    "especialidad": "Pilates",
+    "telefono": "0961234567",
+    "correo": "andrea@gmail.com",
+    "precio": 22.50,
+    "fechaDisponible": "2026-12-28"
+  },
+  {
+    "idEntrenador": 5,
+    "nombre": "Jose",
+    "especialidad": "Spinning",
+    "telefono": "0951234567",
+    "correo": "jose@gmail.com",
+    "precio": 28.00,
+    "fechaDisponible": "2026-12-30"
+  },
+  {
+    "idEntrenador": 6,
+    "nombre": "Lucia",
+    "especialidad": "Zumba",
+    "telefono": "0941234567",
+    "correo": "lucia@gmail.com",
+    "precio": 18.50,
+    "fechaDisponible": "2027-01-05"
+  },
+  {
+    "idEntrenador": 7,
+    "nombre": "Miguel",
+    "especialidad": "Boxeo",
+    "telefono": "0931234567",
+    "correo": "miguel@gmail.com",
+    "precio": 35.00,
+    "fechaDisponible": "2027-01-10"
+  },
+  {
+    "idEntrenador": 8,
+    "nombre": "Daniela",
+    "especialidad": "Natacion",
+    "telefono": "0921234567",
+    "correo": "daniela@gmail.com",
+    "precio": 27.50,
+    "fechaDisponible": "2027-01-15"
+  },
+  {
+    "idEntrenador": 9,
+    "nombre": "Roberto",
+    "especialidad": "Fisicoculturismo",
+    "telefono": "0911234567",
+    "correo": "roberto@gmail.com",
+    "precio": 32.00,
+    "fechaDisponible": "2027-01-20"
+  },
+  {
+    "idEntrenador": 10,
+    "nombre": "Sofia",
+    "especialidad": "Entrenamiento funcional",
+    "telefono": "0901234567",
+    "correo": "sofia@gmail.com",
+    "precio": 24.00,
+    "fechaDisponible": "2027-01-25"
+  }
+]

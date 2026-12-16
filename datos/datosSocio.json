@@ -1,0 +1,53 @@
+
+[
+  {
+    "cedula": "0801234567",
+    "nombre": "Carlos Mendoza",
+    "email": "carlos@gmail.com"
+  },
+  {
+    "cedula": "0802345678",
+    "nombre": "Maria Torres",
+    "email": "maria@gmail.com"
+  },
+  {
+    "cedula": "0803456789",
+    "nombre": "Jose Ramirez",
+    "email": "jose@gmail.com"
+  },
+  {
+    "cedula": "0804567890",
+    "nombre": "Ana Lopez",
+    "email": "ana@gmail.com"
+  },
+  {
+    "cedula": "0805678901",
+    "nombre": "Pedro Zambrano",
+    "email": "pedro@gmail.com"
+  },
+  {
+    "cedula": "0806789012",
+    "nombre": "Daniela Vera",
+    "email": "daniela@gmail.com"
+  },
+  {
+    "cedula": "0807890123",
+    "nombre": "Luis Castro",
+    "email": "luis@gmail.com"
+  },
+  {
+    "cedula": "0808901234",
+    "nombre": "Gabriela Ruiz",
+    "email": "gabriela@gmail.com"
+  },
+  {
+    "cedula": "0809012345",
+    "nombre": "Miguel Ortiz",
+    "email": "miguel@gmail.com"
+  },
+  {
+    "cedula": "0800123456",
+    "nombre": "Andrea Moreira",
+    "email": "andrea@gmail.com"
+  }
+]

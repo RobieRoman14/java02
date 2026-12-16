@@ -1,0 +1,10 @@
+1;Carlos;Musculacion;0991234567;carlos@gmail.com;25.50;2026-12-20
+2;Maria;Yoga;0987654321;maria@gmail.com;20.00;2026-12-22
+3;Pedro;Crossfit;0971234567;pedro@gmail.com;30.00;2026-12-25
+4;Andrea;Pilates;0961234567;andrea@gmail.com;22.50;2026-12-28
+5;Jose;Spinning;0951234567;jose@gmail.com;28.00;2026-12-30
+6;Lucia;Zumba;0941234567;lucia@gmail.com;18.50;2027-01-05
+7;Miguel;Boxeo;0931234567;miguel@gmail.com;35.00;2027-01-10
+8;Daniela;Natacion;0921234567;daniela@gmail.com;27.50;2027-01-15
+9;Roberto;Fisicoculturismo;0911234567;roberto@gmail.com;32.00;2027-01-20
+10;Sofia;Entrenamiento funcional;0901234567;sofia@gmail.com;24.00;2027-01-25
