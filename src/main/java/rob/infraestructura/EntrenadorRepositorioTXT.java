@@ -1,23 +1,22 @@
-
 package rob.infraestructura;
 
 import rob.dominio.Entrenador;
-import java.util.List;
-import java.util.ArrayList;
+import java.math.BigDecimal;
 import java.nio.file.Files;
 import java.nio.file.Path;
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
 
-public class EntrenadorRepositorioTXT {
+public class EntrenadorRepositorioTXT implements EntrenadorRepositorio {
 
-    // Atributos
-    private String nombreArchivo;
+    private final String nombreArchivo;
 
-    // Constructor
     public EntrenadorRepositorioTXT(String nombreArchivo) {
         this.nombreArchivo = nombreArchivo;
     }
 
-    // Métodos
+    @Override
     public List<Entrenador> getAll() {
         List<Entrenador> lista = new ArrayList<>();
 
@@ -25,15 +24,19 @@ public class EntrenadorRepositorioTXT {
             List<String> contenido = Files.readAllLines(Path.of(nombreArchivo));
 
             for (String fila : contenido) {
+                if (fila == null || fila.isBlank()) {
+                    continue;
+                }
+
                 String[] campos = fila.split(";", -1);
 
-                String idEntrenador = campos[0];
-                String nombre = campos[1];
-                String especialidad = campos[2];
-                String telefono = campos[3];
-                String correo = campos[4];
-                String precio = campos[5];
-                String fechaDisponible = campos[6];
+                String idEntrenador = campos[0].trim();
+                String nombre = campos[1].trim();
+                String especialidad = campos[2].trim();
+                String telefono = campos[3].trim();
+                String correo = campos[4].trim();
+                BigDecimal precio = new BigDecimal(campos[5].trim().replace(",", "."));
+                LocalDate fechaDisponible = LocalDate.parse(campos[6].trim());
 
                 Entrenador entrenador = new Entrenador(
                     idEntrenador,

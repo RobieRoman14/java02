@@ -1,20 +1,20 @@
-
 package rob.infraestructura;
-
-import rob.dominio.Entrenador;
-import java.util.List;
-import java.util.ArrayList;
-import java.nio.file.Files;
-import java.nio.file.Path;
 
 import com.google.gson.JsonArray;
 import com.google.gson.JsonObject;
 import com.google.gson.JsonParser;
+import rob.dominio.Entrenador;
+import java.math.BigDecimal;
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.time.LocalDate;
+import java.util.ArrayList;
+import java.util.List;
 
-public class EntrenadorRepositorioJSON {
+public class EntrenadorRepositorioJSON implements EntrenadorRepositorio {
 
     // Atributos
-    private String nombreArchivo;
+    private final String nombreArchivo;
 
     // Constructor
     public EntrenadorRepositorioJSON(String nombreArchivo) {
@@ -22,6 +22,7 @@ public class EntrenadorRepositorioJSON {
     }
 
     // Métodos
+    @Override
     public List<Entrenador> getAll() {
         List<Entrenador> lista = new ArrayList<>();
 
@@ -32,16 +33,19 @@ public class EntrenadorRepositorioJSON {
                     .getAsJsonArray();
 
             for (int i = 0; i < datos.size(); i++) {
-
                 JsonObject objeto = datos.get(i).getAsJsonObject();
 
-                String idEntrenador = objeto.get("idEntrenador").getAsString();
-                String nombre = objeto.get("nombre").getAsString();
-                String especialidad = objeto.get("especialidad").getAsString();
-                String telefono = objeto.get("telefono").getAsString();
-                String correo = objeto.get("correo").getAsString();
-                String precio = objeto.get("precio").getAsString();
-                String fechaDisponible = objeto.get("fechaDisponible").getAsString();
+                String idEntrenador = objeto.get("idEntrenador").getAsString().trim();
+                String nombre = objeto.get("nombre").getAsString().trim();
+                String especialidad = objeto.get("especialidad").getAsString().trim();
+                String telefono = objeto.get("telefono").getAsString().trim();
+                String correo = objeto.get("correo").getAsString().trim();
+                BigDecimal precio = new BigDecimal(
+                        objeto.get("precio").getAsString().trim().replace(",", ".")
+                );
+                LocalDate fechaDisponible = LocalDate.parse(
+                        objeto.get("fechaDisponible").getAsString().trim()
+                );
 
                 Entrenador entrenador = new Entrenador(
                     idEntrenador,

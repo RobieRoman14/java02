@@ -1,0 +1,9 @@
+{
+  "tipoEntrada": "DB",
+  "tipoSalida": "Ventana",
+  "nombreArchivo": "datos/datosEntrenador.txt",
+  "plantillaHTML": "formatos/plantillaHTML.txt",
+  "DBUrl": "jdbc:mysql://localhost:3308/gymdb?useSSL=false&serverTimezone=UTC",
+  "DBUser": "admin",
+  "DBPassword": "admin"
+}

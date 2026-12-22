@@ -1,10 +1,15 @@
+C:\Prueba\GYM\src\main\java\rob\aplicacion\EntrenadorRepositorioFactory.java
 C:\Prueba\GYM\src\main\java\rob\dominio\App.java
+C:\Prueba\GYM\src\main\java\rob\dominio\Configuracion.java
 C:\Prueba\GYM\src\main\java\rob\dominio\Entrenador.java
-C:\Prueba\GYM\src\main\java\rob\dominio\EntrenadorVentana.java
 C:\Prueba\GYM\src\main\java\rob\dominio\Socio.java
+C:\Prueba\GYM\src\main\java\rob\infraestructura\EntrenadorRepositorio.java
+C:\Prueba\GYM\src\main\java\rob\infraestructura\EntrenadorRepositorioDB.java
 C:\Prueba\GYM\src\main\java\rob\infraestructura\EntrenadorRepositorioJSON.java
 C:\Prueba\GYM\src\main\java\rob\infraestructura\EntrenadorRepositorioTXT.java
 C:\Prueba\GYM\src\main\java\rob\infraestructura\SocioRepositorioJSON.java
 C:\Prueba\GYM\src\main\java\rob\infraestructura\SocioRepositorioTXT.java
 C:\Prueba\GYM\src\main\java\rob\presentacion\EntrenadorConsola.java
+C:\Prueba\GYM\src\main\java\rob\presentacion\EntrenadorTabla.java
+C:\Prueba\GYM\src\main\java\rob\presentacion\EntrenadorVentana.java
 C:\Prueba\GYM\src\main\java\rob\presentacion\SocioConsola.java

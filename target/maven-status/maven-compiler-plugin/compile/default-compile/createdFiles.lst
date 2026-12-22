@@ -1,5 +1,15 @@
+rob\dominio\App.class
+rob\presentacion\EntrenadorTabla.class
+rob\infraestructura\SocioRepositorioTXT.class
+rob\infraestructura\EntrenadorRepositorioDB.class
+rob\aplicacion\EntrenadorRepositorioFactory.class
+rob\presentacion\EntrenadorVentana.class
+rob\dominio\Configuracion.class
 rob\dominio\Entrenador.class
+rob\infraestructura\SocioRepositorioJSON.class
 rob\presentacion\EntrenadorConsola.class
 rob\infraestructura\EntrenadorRepositorioJSON.class
+rob\presentacion\SocioConsola.class
 rob\infraestructura\EntrenadorRepositorioTXT.class
-rob\presentacion\EntrenadorVentana.class
+rob\dominio\Socio.class
+rob\infraestructura\EntrenadorRepositorio.class
